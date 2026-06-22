@@ -8,7 +8,8 @@ This repository demonstrates fundamental techniques for detecting and handling o
 - Detecting outliers using statistical methods
 - Interquartile Range (IQR) method
 - Z-Score method
-- Visualizing outliers with boxplots and histograms
+- Winsorization technique
+- Visualizing outliers using boxplots and histograms
 - Removing outliers
 - Capping and flooring techniques
 - Impact of outliers on machine learning models
@@ -20,7 +21,8 @@ This repository demonstrates fundamental techniques for detecting and handling o
 - NumPy
 - Matplotlib
 - Seaborn
+- SciPy (optional for statistical methods)
 
 ## Purpose
 
-The purpose of this project is to build a strong understanding of outlier detection and treatment techniques, enabling the creation of cleaner datasets and more reliable machine learning models.
+The purpose of this project is to build a strong understanding of outlier detection and treatment techniques, including Winsorization, to create cleaner datasets and improve the reliability and performance of machine learning models.
